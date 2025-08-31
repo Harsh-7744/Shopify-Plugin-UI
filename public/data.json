@@ -1,0 +1,39 @@
+{
+  "customer": {
+    "name": "John Doe",
+    "email": "john@example.com"
+  },
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Headphones",
+      "price": 79.99,
+      "inventory": 5
+    },
+    {
+      "id": 2,
+      "title": "Washing Machine",
+      "price": 129.99,
+      "inventory": 12
+    },
+    {
+      "id": 3,
+      "title": "Bluetooth Speaker",
+      "price": 59.0,
+      "inventory": 8
+    },
+    {
+      "id": 4,
+      "title": "USB-C Charger 65W",
+      "price": 39.5,
+      "inventory": 3
+    },
+    {
+      "id": 5,
+      "title": "Laptop Stand",
+      "price": 29.99,
+      "inventory": 0
+    }
+  ],
+  "cart": []
+}
